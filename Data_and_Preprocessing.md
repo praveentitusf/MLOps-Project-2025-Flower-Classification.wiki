@@ -22,3 +22,20 @@ DVC ensures dataset versions are always reproducible.
 ## 🔧 Preprocessing Pipeline
 
 Located in:  
+
+### Steps:
+- Load raw images  
+- Resize to **224×224**  
+- Normalize (ImageNet mean/std)  
+- Apply light augmentations:
+  - random crop  
+  - horizontal flip  
+  - color jitter  
+- Encode labels  
+- Split into train/val/test  
+
+### Default Split
+- 70% training  
+- 15% validation  
+- 15% testing  
+
