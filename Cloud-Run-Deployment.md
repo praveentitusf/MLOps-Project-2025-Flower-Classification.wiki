@@ -9,9 +9,6 @@ gcloud run deploy flower-frontend --source .
 
 
 ---
-
-# 📄 **7. Project_Structure_Explained.md**
-
 ```markdown
 # Project Structure Explained
 
